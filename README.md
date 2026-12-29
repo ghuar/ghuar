@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm ghuar 👋</h1>
 
 <p align="center">
-  <b>Data Science &amp; Big Data Technology undergraduate</b><br>
-  Exploring data engineering, AI tools, and small products people can actually use.
+    Exploring data engineering, AI tools, and small products people can actually use.
 </p>
 
 <p align="center">
